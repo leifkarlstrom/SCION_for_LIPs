@@ -3,7 +3,7 @@
 
 This repository contains source code for the SCION (Spatial Continuous IntegratiON) global climate-biogeochemical model, including modifications that account for solid earth degassing from LIPs and functionality to integrate the code into a Bayesian Markov chain Monte Carlo inversion routine for parameter estimation. 
 
-The code is forked from the default SCION repository: https://github.com/bjwmills/SCION
+The code is modified from the SCION repository: https://github.com/bjwmills/SCION
 
 It contains the following modifications/additions: 
 - Vegetation feedbacks in the early Jurassic, as in https://github.com/ZhenXuJane/SCION_Xu2025
